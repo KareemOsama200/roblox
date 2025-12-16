@@ -1,0 +1,406 @@
+2025-12-16 20:12:45,464 - __main__ - INFO - Roblox Analytics System Starting...
+2025-12-16 20:12:45,464 - __main__ - INFO - Update interval: 30 minutes
+2025-12-16 20:12:45,464 - __main__ - INFO - Google Sheets: Disabled
+2025-12-16 20:12:45,464 - __main__ - INFO - Running single collection...
+2025-12-16 20:12:45,464 - __main__ - INFO - ==================================================
+2025-12-16 20:12:45,464 - __main__ - INFO - Starting Roblox data collection...
+2025-12-16 20:12:45,464 - __main__ - INFO - Fetching games from all categories...
+2025-12-16 20:12:45,465 - src.roblox_fetcher - INFO - Fetching Popular games...
+2025-12-16 20:12:45,562 - src.roblox_fetcher - ERROR - Request failed for https://games.roblox.com/v1/games/list: 404 Client Error: Not Found for url: https://games.roblox.com/v1/games/list?sortToken=GamesPageV2Sorts_PopularNow&limit=50
+2025-12-16 20:12:47,616 - src.roblox_fetcher - ERROR - Request failed for https://games.roblox.com/v1/games/list: 404 Client Error: Not Found for url: https://games.roblox.com/v1/games/list?sortToken=GamesPageV2Sorts_PopularNow&limit=50
+2025-12-16 20:12:49,668 - src.roblox_fetcher - ERROR - Request failed for https://games.roblox.com/v1/games/list: 404 Client Error: Not Found for url: https://games.roblox.com/v1/games/list?sortToken=GamesPageV2Sorts_PopularNow&limit=50
+2025-12-16 20:12:49,669 - src.roblox_fetcher - ERROR - Failed to fetch popular games: RetryError[<Future at 0x7f9900286350 state=finished raised HTTPError>]
+2025-12-16 20:12:49,669 - src.roblox_fetcher - INFO - Got 0 games from Popular
+2025-12-16 20:12:49,669 - src.roblox_fetcher - INFO - Fetching Trending games...
+2025-12-16 20:12:49,721 - src.roblox_fetcher - ERROR - Request failed for https://games.roblox.com/v1/games/list: 404 Client Error: Not Found for url: https://games.roblox.com/v1/games/list?sortToken=GamesPageV2Sorts_Trending&limit=50
+2025-12-16 20:12:51,775 - src.roblox_fetcher - ERROR - Request failed for https://games.roblox.com/v1/games/list: 404 Client Error: Not Found for url: https://games.roblox.com/v1/games/list?sortToken=GamesPageV2Sorts_Trending&limit=50
+2025-12-16 20:12:53,828 - src.roblox_fetcher - ERROR - Request failed for https://games.roblox.com/v1/games/list: 404 Client Error: Not Found for url: https://games.roblox.com/v1/games/list?sortToken=GamesPageV2Sorts_Trending&limit=50
+2025-12-16 20:12:53,828 - src.roblox_fetcher - ERROR - Failed to fetch trending games: RetryError[<Future at 0x7f98ffd77790 state=finished raised HTTPError>]
+2025-12-16 20:12:53,828 - src.roblox_fetcher - INFO - Got 0 games from Trending
+2025-12-16 20:12:53,829 - src.roblox_fetcher - INFO - Fetching Top Rated games...
+2025-12-16 20:12:53,886 - src.roblox_fetcher - ERROR - Request failed for https://games.roblox.com/v1/games/list: 404 Client Error: Not Found for url: https://games.roblox.com/v1/games/list?sortToken=GamesPageV2Sorts_TopRated&limit=50
+2025-12-16 20:12:55,939 - src.roblox_fetcher - ERROR - Request failed for https://games.roblox.com/v1/games/list: 404 Client Error: Not Found for url: https://games.roblox.com/v1/games/list?sortToken=GamesPageV2Sorts_TopRated&limit=50
+2025-12-16 20:12:58,100 - src.roblox_fetcher - ERROR - Request failed for https://games.roblox.com/v1/games/list: 404 Client Error: Not Found for url: https://games.roblox.com/v1/games/list?sortToken=GamesPageV2Sorts_TopRated&limit=50
+2025-12-16 20:12:58,100 - src.roblox_fetcher - ERROR - Failed to fetch top rated games: RetryError[<Future at 0x7f9900286350 state=finished raised HTTPError>]
+2025-12-16 20:12:58,100 - src.roblox_fetcher - INFO - Got 0 games from Top Rated
+2025-12-16 20:12:58,100 - __main__ - INFO - Fetched 0 total games across 3 categories
+2025-12-16 20:12:58,100 - __main__ - WARNING - No games fetched. Check API connectivity.
+2025-12-16 20:12:58,101 - __main__ - INFO - Result: {'status': 'no_data', 'experiences': 0}
+2025-12-16 20:15:27,527 - __main__ - INFO - Roblox Analytics System Starting...
+2025-12-16 20:15:27,527 - __main__ - INFO - Update interval: 30 minutes
+2025-12-16 20:15:27,527 - __main__ - INFO - Google Sheets: Disabled
+2025-12-16 20:15:27,527 - __main__ - INFO - Running single collection...
+2025-12-16 20:15:27,528 - __main__ - INFO - ==================================================
+2025-12-16 20:15:27,528 - __main__ - INFO - Starting Roblox data collection...
+2025-12-16 20:15:27,528 - __main__ - INFO - Fetching games from all categories...
+2025-12-16 20:15:27,528 - src.roblox_fetcher - INFO - Fetching popular Roblox experiences...
+2025-12-16 20:15:27,528 - src.roblox_fetcher - INFO - Category Popular: 15 games
+2025-12-16 20:15:27,528 - src.roblox_fetcher - INFO - Category Trending: 15 games
+2025-12-16 20:15:27,528 - src.roblox_fetcher - INFO - Category Top Rated: 15 games
+2025-12-16 20:15:27,528 - __main__ - INFO - Fetched 45 total games across 3 categories
+2025-12-16 20:15:27,528 - __main__ - INFO - Enriching game data with details and votes...
+2025-12-16 20:15:27,528 - src.roblox_fetcher - INFO - Fetching details for 44 unique games...
+2025-12-16 20:15:27,671 - src.roblox_fetcher - ERROR - Request failed for https://games.roblox.com/v1/games: 400 Client Error: Bad Request for url: https://games.roblox.com/v1/games?universeIds=4451195522%2C7681541%2C3006721034%2C189707%2C5774721036%2C3358965265%2C537413528%2C4976884505%2C2753915549%2C4558804255%2C4793967653%2C5839456556%2C4116776620%2C4754324399%2C2592428848%2C5597632690%2C6312488628%2C1224212277%2C4442272183%2C3017775034%2C3008370364%2C286090429%2C5853107391%2C3759218498%2C4823671747%2C4872321990%2C2563455047%2C3956818381%2C4652873167%2C1537690962%2C1962086868%2C4922632661%2C65241%2C3213400282%2C5060882268%2C5731679%2C4756681186%2C920587237%2C3527629287%2C185655149%2C6284583030%2C3260590327%2C142823291%2C5306359293
+2025-12-16 20:15:29,754 - src.roblox_fetcher - ERROR - Request failed for https://games.roblox.com/v1/games: 400 Client Error: Bad Request for url: https://games.roblox.com/v1/games?universeIds=4451195522%2C7681541%2C3006721034%2C189707%2C5774721036%2C3358965265%2C537413528%2C4976884505%2C2753915549%2C4558804255%2C4793967653%2C5839456556%2C4116776620%2C4754324399%2C2592428848%2C5597632690%2C6312488628%2C1224212277%2C4442272183%2C3017775034%2C3008370364%2C286090429%2C5853107391%2C3759218498%2C4823671747%2C4872321990%2C2563455047%2C3956818381%2C4652873167%2C1537690962%2C1962086868%2C4922632661%2C65241%2C3213400282%2C5060882268%2C5731679%2C4756681186%2C920587237%2C3527629287%2C185655149%2C6284583030%2C3260590327%2C142823291%2C5306359293
+2025-12-16 20:15:31,836 - src.roblox_fetcher - ERROR - Request failed for https://games.roblox.com/v1/games: 400 Client Error: Bad Request for url: https://games.roblox.com/v1/games?universeIds=4451195522%2C7681541%2C3006721034%2C189707%2C5774721036%2C3358965265%2C537413528%2C4976884505%2C2753915549%2C4558804255%2C4793967653%2C5839456556%2C4116776620%2C4754324399%2C2592428848%2C5597632690%2C6312488628%2C1224212277%2C4442272183%2C3017775034%2C3008370364%2C286090429%2C5853107391%2C3759218498%2C4823671747%2C4872321990%2C2563455047%2C3956818381%2C4652873167%2C1537690962%2C1962086868%2C4922632661%2C65241%2C3213400282%2C5060882268%2C5731679%2C4756681186%2C920587237%2C3527629287%2C185655149%2C6284583030%2C3260590327%2C142823291%2C5306359293
+2025-12-16 20:15:31,836 - src.roblox_fetcher - ERROR - Failed to fetch game details: RetryError[<Future at 0x7f039aa342d0 state=finished raised HTTPError>]
+2025-12-16 20:15:31,836 - src.roblox_fetcher - INFO - Fetching vote data...
+2025-12-16 20:15:31,945 - __main__ - INFO - Processing experience data...
+2025-12-16 20:15:31,947 - src.data_processor - INFO - Processing 15 games from Popular
+2025-12-16 20:15:31,948 - src.data_processor - INFO - Processing 15 games from Trending
+2025-12-16 20:15:31,949 - src.data_processor - INFO - Processing 15 games from Top Rated
+2025-12-16 20:15:31,950 - src.data_processor - INFO - Processed 44 unique experiences
+2025-12-16 20:15:31,950 - __main__ - INFO - Google Sheets not configured. Data collected but not exported.
+2025-12-16 20:15:31,950 - __main__ - INFO - 
+Sample data collected:
+2025-12-16 20:15:31,950 - __main__ - INFO - --------------------------------------------------------------------------------
+2025-12-16 20:15:31,951 - __main__ - INFO -   Unknown                        | Players:          0 | Visits:               0 | Category: Popular
+2025-12-16 20:15:31,953 - __main__ - INFO -   Unknown                        | Players:          0 | Visits:               0 | Category: Popular
+2025-12-16 20:15:31,953 - __main__ - INFO -   Unknown                        | Players:          0 | Visits:               0 | Category: Popular
+2025-12-16 20:15:31,953 - __main__ - INFO -   Unknown                        | Players:          0 | Visits:               0 | Category: Popular
+2025-12-16 20:15:31,953 - __main__ - INFO -   Unknown                        | Players:          0 | Visits:               0 | Category: Popular
+2025-12-16 20:15:31,953 - __main__ - INFO - --------------------------------------------------------------------------------
+2025-12-16 20:15:31,953 - __main__ - INFO - Collection completed in 4.43 seconds
+2025-12-16 20:15:31,953 - __main__ - INFO - Processed 44 unique experiences
+2025-12-16 20:15:31,953 - __main__ - INFO - ==================================================
+2025-12-16 20:15:31,953 - __main__ - INFO - Result: {'status': 'success', 'experiences': 44, 'categories': ['Popular', 'Trending', 'Top Rated']}
+2025-12-16 20:17:16,402 - __main__ - INFO - Roblox Analytics System Starting...
+2025-12-16 20:17:16,402 - __main__ - INFO - Update interval: 30 minutes
+2025-12-16 20:17:16,402 - __main__ - INFO - Google Sheets: Disabled
+2025-12-16 20:17:16,402 - __main__ - INFO - Running single collection...
+2025-12-16 20:17:16,403 - __main__ - INFO - ==================================================
+2025-12-16 20:17:16,403 - __main__ - INFO - Starting Roblox data collection...
+2025-12-16 20:17:16,403 - __main__ - INFO - Fetching games from all categories...
+2025-12-16 20:17:16,403 - src.roblox_fetcher - INFO - Converting place IDs to universe IDs...
+2025-12-16 20:17:19,468 - src.roblox_fetcher - INFO - Converted 39 place IDs to universe IDs
+2025-12-16 20:17:19,468 - src.roblox_fetcher - INFO - Category Popular: 13 games
+2025-12-16 20:17:19,468 - src.roblox_fetcher - INFO - Category Trending: 13 games
+2025-12-16 20:17:19,469 - src.roblox_fetcher - INFO - Category Top Rated: 13 games
+2025-12-16 20:17:19,469 - __main__ - INFO - Fetched 39 total games across 3 categories
+2025-12-16 20:17:19,469 - __main__ - INFO - Enriching game data with details and votes...
+2025-12-16 20:17:19,470 - src.roblox_fetcher - INFO - Fetching details for 38 unique games...
+2025-12-16 20:17:19,820 - src.roblox_fetcher - INFO - Got details for 38 games
+2025-12-16 20:17:19,820 - src.roblox_fetcher - INFO - Fetching vote data...
+2025-12-16 20:17:19,903 - src.roblox_fetcher - INFO - Got votes for 38 games
+2025-12-16 20:17:19,903 - __main__ - INFO - Processing experience data...
+2025-12-16 20:17:19,904 - src.data_processor - INFO - Processing 13 games from Popular
+2025-12-16 20:17:19,904 - src.data_processor - INFO - Processing 13 games from Trending
+2025-12-16 20:17:19,904 - src.data_processor - INFO - Processing 13 games from Top Rated
+2025-12-16 20:17:19,904 - src.data_processor - INFO - Processed 38 unique experiences
+2025-12-16 20:17:19,905 - __main__ - INFO - Google Sheets not configured. Data collected but not exported.
+2025-12-16 20:17:19,905 - __main__ - INFO - 
+Sample data collected:
+2025-12-16 20:17:19,905 - __main__ - INFO - --------------------------------------------------------------------------------
+2025-12-16 20:17:19,905 - __main__ - INFO -   Blox Fruits                    | Players:    249,408 | Visits:  56,614,046,721 | Category: Popular, Trending
+2025-12-16 20:17:19,905 - __main__ - INFO -   [🎁Day 16] Adopt Me!            | Players:    305,986 | Visits:  41,342,538,670 | Category: Popular
+2025-12-16 20:17:19,905 - __main__ - INFO -   Bee Swarm Simulator            | Players:     82,624 | Visits:   3,584,370,708 | Category: Popular
+2025-12-16 20:17:19,905 - __main__ - INFO -   LKJSAHDGKSADHJKJF's Place      | Players:          0 | Visits:               0 | Category: Popular
+2025-12-16 20:17:19,905 - __main__ - INFO -   Iloveheadgehogs101's Place     | Players:          0 | Visits:               0 | Category: Popular
+2025-12-16 20:17:19,905 - __main__ - INFO - --------------------------------------------------------------------------------
+2025-12-16 20:17:19,905 - __main__ - INFO - Collection completed in 3.50 seconds
+2025-12-16 20:17:19,905 - __main__ - INFO - Processed 38 unique experiences
+2025-12-16 20:17:19,905 - __main__ - INFO - ==================================================
+2025-12-16 20:17:19,906 - __main__ - INFO - Result: {'status': 'success', 'experiences': 38, 'categories': ['Popular', 'Trending', 'Top Rated']}
+2025-12-16 20:22:15,655 - __main__ - INFO - Roblox Analytics System Starting...
+2025-12-16 20:22:15,656 - __main__ - INFO - Update interval: 30 minutes
+2025-12-16 20:22:15,656 - __main__ - INFO - Google Sheets: Disabled
+2025-12-16 20:22:15,657 - __main__ - INFO - Running single collection...
+2025-12-16 20:22:15,658 - __main__ - INFO - ==================================================
+2025-12-16 20:22:15,658 - __main__ - INFO - Starting Roblox data collection...
+2025-12-16 20:22:15,658 - __main__ - INFO - Fetching games from all categories...
+2025-12-16 20:22:15,659 - src.roblox_fetcher - INFO - Attempting to fetch live front-page categories from Roblox API...
+2025-12-16 20:22:15,897 - src.roblox_fetcher - INFO - Fetched 85 games from live API for 'top-playing-now'
+2025-12-16 20:22:15,897 - src.roblox_fetcher - INFO - Category 'Top Playing Now': 85 live games
+2025-12-16 20:22:16,055 - src.roblox_fetcher - INFO - Fetched 83 games from live API for 'top-trending'
+2025-12-16 20:22:16,055 - src.roblox_fetcher - INFO - Category 'Top Trending': 83 live games
+2025-12-16 20:22:16,170 - src.roblox_fetcher - INFO - Fetched 28 games from live API for 'up-and-coming'
+2025-12-16 20:22:16,171 - src.roblox_fetcher - INFO - Category 'Up-and-Coming': 28 live games
+2025-12-16 20:22:16,171 - src.roblox_fetcher - INFO - Successfully fetched live front-page data
+2025-12-16 20:22:16,171 - __main__ - INFO - Fetched 196 total games across 3 categories
+2025-12-16 20:22:16,171 - __main__ - INFO - Enriching game data with details and votes...
+2025-12-16 20:22:16,171 - src.roblox_fetcher - INFO - Fetching full details for 152 unique games...
+2025-12-16 20:22:16,933 - src.roblox_fetcher - INFO - Got details for 152 games
+2025-12-16 20:22:16,933 - src.roblox_fetcher - INFO - Fetching vote data...
+2025-12-16 20:22:17,201 - src.roblox_fetcher - INFO - Got votes for 152 games
+2025-12-16 20:22:17,205 - __main__ - INFO - Processing experience data...
+2025-12-16 20:22:17,205 - src.data_processor - INFO - Processing 85 games from Top Playing Now
+2025-12-16 20:22:17,208 - src.data_processor - INFO - Processing 83 games from Top Trending
+2025-12-16 20:22:17,210 - src.data_processor - INFO - Processing 28 games from Up-and-Coming
+2025-12-16 20:22:17,211 - src.data_processor - INFO - Processed 152 unique experiences
+2025-12-16 20:22:17,211 - __main__ - INFO - Google Sheets not configured. Data collected but not exported.
+2025-12-16 20:22:17,211 - __main__ - INFO - 
+Sample data collected:
+2025-12-16 20:22:17,212 - __main__ - INFO - --------------------------------------------------------------------------------
+2025-12-16 20:22:17,212 - __main__ - INFO -   [🎄UPD] Fish It! 🐟              | Players:    912,415 | Visits:   2,341,422,005 | Category: Top Playing Now
+2025-12-16 20:22:17,212 - __main__ - INFO -   [🎄] 99 Nights in the Forest 🔦  | Players:    807,924 | Visits:  20,029,170,714 | Category: Top Playing Now
+2025-12-16 20:22:17,212 - __main__ - INFO -   Brookhaven 🏡RP                 | Players:    593,377 | Visits:  75,714,953,035 | Category: Top Playing Now
+2025-12-16 20:22:17,212 - __main__ - INFO -   [🎁] Steal a Brainrot           | Players:    571,043 | Visits:  48,601,027,978 | Category: Top Playing Now
+2025-12-16 20:22:17,212 - __main__ - INFO -   [🎁Day 16] Adopt Me!            | Players:    306,142 | Visits:  41,342,619,756 | Category: Top Playing Now
+2025-12-16 20:22:17,212 - __main__ - INFO - --------------------------------------------------------------------------------
+2025-12-16 20:22:17,213 - __main__ - INFO - Collection completed in 1.56 seconds
+2025-12-16 20:22:17,213 - __main__ - INFO - Processed 152 unique experiences
+2025-12-16 20:22:17,213 - __main__ - INFO - ==================================================
+2025-12-16 20:22:17,214 - __main__ - INFO - Result: {'status': 'success', 'experiences': 152, 'categories': ['Top Playing Now', 'Top Trending', 'Up-and-Coming']}
+2025-12-16 20:24:39,512 - __main__ - INFO - Roblox Analytics System Starting...
+2025-12-16 20:24:39,512 - __main__ - INFO - Update interval: 30 minutes
+2025-12-16 20:24:39,512 - __main__ - INFO - Google Sheets: Disabled
+2025-12-16 20:24:39,513 - __main__ - INFO - Running single collection...
+2025-12-16 20:24:39,513 - __main__ - INFO - ==================================================
+2025-12-16 20:24:39,513 - __main__ - INFO - Starting Roblox data collection...
+2025-12-16 20:24:39,513 - __main__ - INFO - Fetching games from all categories...
+2025-12-16 20:24:39,513 - src.roblox_fetcher - INFO - Attempting to fetch live front-page categories from Roblox API...
+2025-12-16 20:24:39,719 - src.roblox_fetcher - INFO - Fetched 85 games from live API for 'top-playing-now'
+2025-12-16 20:24:39,719 - src.roblox_fetcher - INFO - Category 'Top Playing Now': 85 live games
+2025-12-16 20:24:39,871 - src.roblox_fetcher - INFO - Fetched 83 games from live API for 'top-trending'
+2025-12-16 20:24:39,871 - src.roblox_fetcher - INFO - Category 'Top Trending': 83 live games
+2025-12-16 20:24:39,972 - src.roblox_fetcher - INFO - Fetched 28 games from live API for 'up-and-coming'
+2025-12-16 20:24:39,972 - src.roblox_fetcher - INFO - Category 'Up-and-Coming': 28 live games
+2025-12-16 20:24:39,972 - src.roblox_fetcher - INFO - Category 'Top Playing Now': 85 live games
+2025-12-16 20:24:39,972 - src.roblox_fetcher - INFO - Category 'Top Trending': 83 live games
+2025-12-16 20:24:39,972 - src.roblox_fetcher - INFO - Category 'Up-and-Coming': 28 live games
+2025-12-16 20:24:39,972 - src.roblox_fetcher - INFO - Successfully fetched all categories from live API
+2025-12-16 20:24:39,972 - __main__ - INFO - Fetched 196 total games across 3 categories
+2025-12-16 20:24:39,972 - __main__ - INFO - Enriching game data with details and votes...
+2025-12-16 20:24:39,972 - src.roblox_fetcher - INFO - Fetching full details for 152 unique games...
+2025-12-16 20:24:40,607 - src.roblox_fetcher - INFO - Got details for 152 games
+2025-12-16 20:24:40,607 - src.roblox_fetcher - INFO - Fetching vote data...
+2025-12-16 20:24:40,860 - src.roblox_fetcher - INFO - Got votes for 152 games
+2025-12-16 20:24:40,860 - __main__ - INFO - Processing experience data...
+2025-12-16 20:24:40,860 - src.data_processor - INFO - Processing 85 games from Top Playing Now
+2025-12-16 20:24:40,862 - src.data_processor - INFO - Processing 83 games from Top Trending
+2025-12-16 20:24:40,863 - src.data_processor - INFO - Processing 28 games from Up-and-Coming
+2025-12-16 20:24:40,863 - src.data_processor - INFO - Processed 152 unique experiences
+2025-12-16 20:24:40,863 - __main__ - INFO - Google Sheets not configured. Data collected but not exported.
+2025-12-16 20:24:40,864 - __main__ - INFO - 
+Sample data collected:
+2025-12-16 20:24:40,864 - __main__ - INFO - --------------------------------------------------------------------------------
+2025-12-16 20:24:40,864 - __main__ - INFO -   [🎄UPD] Fish It! 🐟              | Players:    912,721 | Visits:   2,341,467,872 | Category: Top Playing Now
+2025-12-16 20:24:40,864 - __main__ - INFO -   [🎄] 99 Nights in the Forest 🔦  | Players:    805,061 | Visits:  20,029,284,369 | Category: Top Playing Now
+2025-12-16 20:24:40,864 - __main__ - INFO -   Brookhaven 🏡RP                 | Players:    591,305 | Visits:  75,715,038,770 | Category: Top Playing Now
+2025-12-16 20:24:40,864 - __main__ - INFO -   [🎁] Steal a Brainrot           | Players:    566,169 | Visits:  48,601,347,700 | Category: Top Playing Now
+2025-12-16 20:24:40,864 - __main__ - INFO -   [🎁Day 16] Adopt Me!            | Players:    305,946 | Visits:  41,342,654,484 | Category: Top Playing Now
+2025-12-16 20:24:40,864 - __main__ - INFO - --------------------------------------------------------------------------------
+2025-12-16 20:24:40,864 - __main__ - INFO - Collection completed in 1.35 seconds
+2025-12-16 20:24:40,864 - __main__ - INFO - Processed 152 unique experiences
+2025-12-16 20:24:40,864 - __main__ - INFO - ==================================================
+2025-12-16 20:24:40,865 - __main__ - INFO - Result: {'status': 'success', 'experiences': 152, 'categories': ['Top Playing Now', 'Top Trending', 'Up-and-Coming'], 'using_fallback': False, 'fallback_categories': []}
+2025-12-16 20:26:23,033 - __main__ - INFO - Roblox Analytics System Starting...
+2025-12-16 20:26:23,034 - __main__ - INFO - Update interval: 30 minutes
+2025-12-16 20:26:23,034 - __main__ - INFO - Google Sheets: Disabled
+2025-12-16 20:26:23,034 - __main__ - INFO - Running single collection...
+2025-12-16 20:26:23,034 - __main__ - INFO - ==================================================
+2025-12-16 20:26:23,034 - __main__ - INFO - Starting Roblox data collection...
+2025-12-16 20:26:23,034 - __main__ - INFO - Fetching games from all categories...
+2025-12-16 20:26:23,034 - src.roblox_fetcher - INFO - Attempting to fetch live front-page categories from Roblox API...
+2025-12-16 20:26:23,253 - src.roblox_fetcher - INFO - Fetched 85 games from live API for 'top-playing-now'
+2025-12-16 20:26:23,253 - src.roblox_fetcher - INFO - Category 'Top Playing Now': 85 live games
+2025-12-16 20:26:23,413 - src.roblox_fetcher - INFO - Fetched 83 games from live API for 'top-trending'
+2025-12-16 20:26:23,413 - src.roblox_fetcher - INFO - Category 'Top Trending': 83 live games
+2025-12-16 20:26:23,523 - src.roblox_fetcher - INFO - Fetched 28 games from live API for 'up-and-coming'
+2025-12-16 20:26:23,523 - src.roblox_fetcher - INFO - Category 'Up-and-Coming': 28 live games
+2025-12-16 20:26:23,523 - src.roblox_fetcher - INFO - Category 'Top Playing Now': 85 live games
+2025-12-16 20:26:23,523 - src.roblox_fetcher - INFO - Category 'Top Trending': 83 live games
+2025-12-16 20:26:23,523 - src.roblox_fetcher - INFO - Category 'Up-and-Coming': 28 live games
+2025-12-16 20:26:23,523 - src.roblox_fetcher - INFO - Successfully fetched all categories from live API
+2025-12-16 20:26:23,524 - __main__ - INFO - Fetched 196 total games across 3 categories
+2025-12-16 20:26:23,524 - __main__ - INFO - Enriching game data with details and votes...
+2025-12-16 20:26:23,524 - src.roblox_fetcher - INFO - Fetching full details for 152 unique games...
+2025-12-16 20:26:24,334 - src.roblox_fetcher - INFO - Got details for 152 games
+2025-12-16 20:26:24,335 - src.roblox_fetcher - INFO - Fetching vote data...
+2025-12-16 20:26:24,721 - src.roblox_fetcher - INFO - Got votes for 152 games
+2025-12-16 20:26:24,722 - __main__ - INFO - Processing experience data...
+2025-12-16 20:26:24,722 - src.data_processor - INFO - Processing 85 games from Top Playing Now
+2025-12-16 20:26:24,723 - src.data_processor - INFO - Processing 83 games from Top Trending
+2025-12-16 20:26:24,725 - src.data_processor - INFO - Processing 28 games from Up-and-Coming
+2025-12-16 20:26:24,725 - src.data_processor - INFO - Processed 152 unique experiences
+2025-12-16 20:26:24,726 - __main__ - INFO - Google Sheets not configured. Data collected but not exported.
+2025-12-16 20:26:24,726 - __main__ - INFO - 
+Sample data collected:
+2025-12-16 20:26:24,726 - __main__ - INFO - --------------------------------------------------------------------------------
+2025-12-16 20:26:24,726 - __main__ - INFO -   [🎄UPD] Fish It! 🐟              | Players:    912,589 | Visits:   2,341,499,596 | Category: Top Playing Now
+2025-12-16 20:26:24,726 - __main__ - INFO -   [🎄] 99 Nights in the Forest 🔦  | Players:    802,468 | Visits:  20,029,367,121 | Category: Top Playing Now
+2025-12-16 20:26:24,726 - __main__ - INFO -   Brookhaven 🏡RP                 | Players:    589,973 | Visits:  75,715,100,922 | Category: Top Playing Now
+2025-12-16 20:26:24,726 - __main__ - INFO -   [🎁] Steal a Brainrot           | Players:    561,250 | Visits:  48,601,593,673 | Category: Top Playing Now
+2025-12-16 20:26:24,726 - __main__ - INFO -   [🎁Day 16] Adopt Me!            | Players:    306,022 | Visits:  41,342,677,125 | Category: Top Playing Now
+2025-12-16 20:26:24,726 - __main__ - INFO - --------------------------------------------------------------------------------
+2025-12-16 20:26:24,726 - __main__ - INFO - Collection completed in 1.69 seconds
+2025-12-16 20:26:24,727 - __main__ - INFO - Processed 152 unique experiences
+2025-12-16 20:26:24,727 - __main__ - INFO - ==================================================
+2025-12-16 20:26:24,727 - __main__ - INFO - Result: {'status': 'success', 'experiences': 152, 'categories': ['Top Playing Now', 'Top Trending', 'Up-and-Coming'], 'using_fallback': False, 'fallback_categories': []}
+2025-12-16 20:27:48,265 - __main__ - INFO - Roblox Analytics System Starting...
+2025-12-16 20:27:48,265 - __main__ - INFO - Update interval: 30 minutes
+2025-12-16 20:27:48,265 - __main__ - INFO - Google Sheets: Disabled
+2025-12-16 20:27:48,266 - __main__ - INFO - Running single collection...
+2025-12-16 20:27:48,266 - __main__ - INFO - ==================================================
+2025-12-16 20:27:48,266 - __main__ - INFO - Starting Roblox data collection...
+2025-12-16 20:27:48,266 - __main__ - INFO - Fetching games from all categories...
+2025-12-16 20:27:48,266 - src.roblox_fetcher - INFO - Attempting to fetch live front-page categories from Roblox API...
+2025-12-16 20:27:48,480 - src.roblox_fetcher - INFO - Fetched 85 games from live API for 'top-playing-now'
+2025-12-16 20:27:48,480 - src.roblox_fetcher - INFO - Category 'Top Playing Now': 85 live games
+2025-12-16 20:27:48,637 - src.roblox_fetcher - INFO - Fetched 83 games from live API for 'top-trending'
+2025-12-16 20:27:48,637 - src.roblox_fetcher - INFO - Category 'Top Trending': 83 live games
+2025-12-16 20:27:48,747 - src.roblox_fetcher - INFO - Fetched 28 games from live API for 'up-and-coming'
+2025-12-16 20:27:48,749 - src.roblox_fetcher - INFO - Category 'Up-and-Coming': 28 live games
+2025-12-16 20:27:48,749 - src.roblox_fetcher - INFO - Category 'Top Playing Now': 85 live games
+2025-12-16 20:27:48,749 - src.roblox_fetcher - INFO - Category 'Top Trending': 83 live games
+2025-12-16 20:27:48,749 - src.roblox_fetcher - INFO - Category 'Up-and-Coming': 28 live games
+2025-12-16 20:27:48,749 - src.roblox_fetcher - INFO - Successfully fetched all categories from live API
+2025-12-16 20:27:48,749 - __main__ - INFO - Fetched 196 total games across 3 categories
+2025-12-16 20:27:48,749 - __main__ - INFO - Enriching game data with details and votes...
+2025-12-16 20:27:48,749 - src.roblox_fetcher - INFO - Fetching full details for 152 unique games...
+2025-12-16 20:27:49,425 - src.roblox_fetcher - INFO - Got details for 152 games
+2025-12-16 20:27:49,426 - src.roblox_fetcher - INFO - Fetching vote data...
+2025-12-16 20:27:49,702 - src.roblox_fetcher - INFO - Got votes for 152 games
+2025-12-16 20:27:49,703 - __main__ - INFO - Processing experience data...
+2025-12-16 20:27:49,703 - src.data_processor - INFO - Processing 85 games from Top Playing Now
+2025-12-16 20:27:49,704 - src.data_processor - INFO - Processing 83 games from Top Trending
+2025-12-16 20:27:49,707 - src.data_processor - INFO - Processing 28 games from Up-and-Coming
+2025-12-16 20:27:49,707 - src.data_processor - INFO - Processed 152 unique experiences
+2025-12-16 20:27:49,707 - __main__ - INFO - Google Sheets not configured. Data collected but not exported.
+2025-12-16 20:27:49,708 - __main__ - INFO - 
+Sample data collected:
+2025-12-16 20:27:49,708 - __main__ - INFO - --------------------------------------------------------------------------------
+2025-12-16 20:27:49,708 - __main__ - INFO -   [🎄UPD] Fish It! 🐟              | Players:    912,589 | Visits:   2,341,525,984 | Category: Top Playing Now
+2025-12-16 20:27:49,708 - __main__ - INFO -   [🎄] 99 Nights in the Forest 🔦  | Players:    799,532 | Visits:  20,029,434,286 | Category: Top Playing Now
+2025-12-16 20:27:49,708 - __main__ - INFO -   Brookhaven 🏡RP                 | Players:    589,973 | Visits:  75,715,148,946 | Category: Top Playing Now
+2025-12-16 20:27:49,708 - __main__ - INFO -   [🎁] Steal a Brainrot           | Players:    558,248 | Visits:  48,601,781,021 | Category: Top Playing Now
+2025-12-16 20:27:49,708 - __main__ - INFO -   [🎁Day 16] Adopt Me!            | Players:    306,138 | Visits:  41,342,697,974 | Category: Top Playing Now
+2025-12-16 20:27:49,708 - __main__ - INFO - --------------------------------------------------------------------------------
+2025-12-16 20:27:49,708 - __main__ - INFO - Collection completed in 1.44 seconds
+2025-12-16 20:27:49,708 - __main__ - INFO - Processed 152 unique experiences
+2025-12-16 20:27:49,709 - __main__ - INFO - ==================================================
+2025-12-16 20:27:49,709 - __main__ - INFO - Result: {'status': 'success', 'experiences': 152, 'categories': ['Top Playing Now', 'Top Trending', 'Up-and-Coming'], 'using_fallback': False, 'fallback_categories': []}
+2025-12-16 20:27:52,834 - __main__ - INFO - Roblox Analytics System Starting...
+2025-12-16 20:27:52,834 - __main__ - INFO - Update interval: 30 minutes
+2025-12-16 20:27:52,834 - __main__ - INFO - Google Sheets: Disabled
+2025-12-16 20:27:52,835 - __main__ - INFO - Running single collection...
+2025-12-16 20:27:52,835 - __main__ - INFO - ==================================================
+2025-12-16 20:27:52,835 - __main__ - INFO - Starting Roblox data collection...
+2025-12-16 20:27:52,835 - __main__ - INFO - Fetching games from all categories...
+2025-12-16 20:27:52,835 - src.roblox_fetcher - INFO - Attempting to fetch live front-page categories from Roblox API...
+2025-12-16 20:27:53,041 - src.roblox_fetcher - INFO - Fetched 85 games from live API for 'top-playing-now'
+2025-12-16 20:27:53,041 - src.roblox_fetcher - INFO - Category 'Top Playing Now': 85 live games
+2025-12-16 20:27:53,205 - src.roblox_fetcher - INFO - Fetched 83 games from live API for 'top-trending'
+2025-12-16 20:27:53,205 - src.roblox_fetcher - INFO - Category 'Top Trending': 83 live games
+2025-12-16 20:27:53,317 - src.roblox_fetcher - INFO - Fetched 28 games from live API for 'up-and-coming'
+2025-12-16 20:27:53,318 - src.roblox_fetcher - INFO - Category 'Up-and-Coming': 28 live games
+2025-12-16 20:27:53,318 - src.roblox_fetcher - INFO - Category 'Top Playing Now': 85 live games
+2025-12-16 20:27:53,318 - src.roblox_fetcher - INFO - Category 'Top Trending': 83 live games
+2025-12-16 20:27:53,318 - src.roblox_fetcher - INFO - Category 'Up-and-Coming': 28 live games
+2025-12-16 20:27:53,318 - src.roblox_fetcher - INFO - Successfully fetched all categories from live API
+2025-12-16 20:27:53,318 - __main__ - INFO - Fetched 196 total games across 3 categories
+2025-12-16 20:27:53,318 - __main__ - INFO - Enriching game data with details and votes...
+2025-12-16 20:27:53,318 - src.roblox_fetcher - INFO - Fetching full details for 152 unique games...
+2025-12-16 20:27:53,792 - src.roblox_fetcher - ERROR - Request failed for https://games.roblox.com/v1/games: 429 Client Error: Too Many Requests for url: https://games.roblox.com/v1/games?universeIds=7008097940%2C2668101271%2C3508322461%2C3317679266%2C1742264997%2C6275120808%2C2619619496%2C994732206%2C2564505263%2C6945584306%2C2992873140%2C7115773109%2C7983308985%2C6701277882%2C5361032378%2C2324662457%2C4839802560%2C1831550657%2C5421899973%2C6331902150%2C8926300874%2C7332711118%2C6443367640%2C65241%2C8641602265%2C7872170209%2C5578556129%2C8316902627%2C7488190691%2C9153264869%2C7709344486%2C5720553711%2C6504986360%2C601130232%2C4568630521%2C4730278139%2C9041359104%2C8834587397%2C6931042565%2C4987856151%2C4777817887%2C5569032992%2C9089893669%2C9132999973%2C7486728492%2C7640282930%2C4658598196%2C245662005%2C6594435384%2C2073329983
+2025-12-16 20:27:55,851 - src.roblox_fetcher - ERROR - Request failed for https://games.roblox.com/v1/games: 429 Client Error: Too Many Requests for url: https://games.roblox.com/v1/games?universeIds=7008097940%2C2668101271%2C3508322461%2C3317679266%2C1742264997%2C6275120808%2C2619619496%2C994732206%2C2564505263%2C6945584306%2C2992873140%2C7115773109%2C7983308985%2C6701277882%2C5361032378%2C2324662457%2C4839802560%2C1831550657%2C5421899973%2C6331902150%2C8926300874%2C7332711118%2C6443367640%2C65241%2C8641602265%2C7872170209%2C5578556129%2C8316902627%2C7488190691%2C9153264869%2C7709344486%2C5720553711%2C6504986360%2C601130232%2C4568630521%2C4730278139%2C9041359104%2C8834587397%2C6931042565%2C4987856151%2C4777817887%2C5569032992%2C9089893669%2C9132999973%2C7486728492%2C7640282930%2C4658598196%2C245662005%2C6594435384%2C2073329983
+2025-12-16 20:27:57,910 - src.roblox_fetcher - ERROR - Request failed for https://games.roblox.com/v1/games: 429 Client Error: Too Many Requests for url: https://games.roblox.com/v1/games?universeIds=7008097940%2C2668101271%2C3508322461%2C3317679266%2C1742264997%2C6275120808%2C2619619496%2C994732206%2C2564505263%2C6945584306%2C2992873140%2C7115773109%2C7983308985%2C6701277882%2C5361032378%2C2324662457%2C4839802560%2C1831550657%2C5421899973%2C6331902150%2C8926300874%2C7332711118%2C6443367640%2C65241%2C8641602265%2C7872170209%2C5578556129%2C8316902627%2C7488190691%2C9153264869%2C7709344486%2C5720553711%2C6504986360%2C601130232%2C4568630521%2C4730278139%2C9041359104%2C8834587397%2C6931042565%2C4987856151%2C4777817887%2C5569032992%2C9089893669%2C9132999973%2C7486728492%2C7640282930%2C4658598196%2C245662005%2C6594435384%2C2073329983
+2025-12-16 20:27:57,910 - src.roblox_fetcher - ERROR - Failed to fetch game details for batch: RetryError[<Future at 0x7fb34ffd77d0 state=finished raised HTTPError>]
+2025-12-16 20:27:58,056 - src.roblox_fetcher - ERROR - Request failed for https://games.roblox.com/v1/games: 429 Client Error: Too Many Requests for url: https://games.roblox.com/v1/games?universeIds=4908792642%2C7436755782%2C7474367816%2C6035872082%2C7074860883%2C3168615253%2C7671049560%2C7920020824%2C6596627293%2C8950496606%2C8795154789%2C5750914919%2C9040189799%2C8066283370%2C8982142320%2C8934032755%2C7094518649%2C1235188606%2C8353463684%2C6657933195%2C7612376466%2C8620685718%2C9155036056%2C7585079192%2C703124385%2C1516533665%2C8093473699%2C88070565%2C7857274278%2C7326934954%2C8791358380%2C7934320560%2C7882829745%2C3990106548%2C873703865%2C4391829435%2C6369934270%2C9228045253%2C2711375305%2C274816972%2C6682487255%2C9230423513%2C210851291%2C5166944221%2C4540138978%2C9029463012%2C8964844004%2C3808081382%2C1202096104%2C5995470825
+2025-12-16 20:28:00,353 - src.roblox_fetcher - INFO - Got details for 102 games
+2025-12-16 20:28:00,353 - src.roblox_fetcher - INFO - Fetching vote data...
+2025-12-16 20:28:00,869 - src.roblox_fetcher - INFO - Got votes for 152 games
+2025-12-16 20:28:00,871 - __main__ - INFO - Processing experience data...
+2025-12-16 20:28:00,873 - src.data_processor - INFO - Processing 85 games from Top Playing Now
+2025-12-16 20:28:00,878 - src.data_processor - INFO - Processing 83 games from Top Trending
+2025-12-16 20:28:00,884 - src.data_processor - INFO - Processing 28 games from Up-and-Coming
+2025-12-16 20:28:00,889 - src.data_processor - INFO - Processed 152 unique experiences
+2025-12-16 20:28:00,892 - __main__ - INFO - Google Sheets not configured. Data collected but not exported.
+2025-12-16 20:28:00,893 - __main__ - INFO - 
+Sample data collected:
+2025-12-16 20:28:00,893 - __main__ - INFO - --------------------------------------------------------------------------------
+2025-12-16 20:28:00,893 - __main__ - INFO -   [🎄UPD] Fish It! 🐟              | Players:    912,531 | Visits:               0 | Category: Top Playing Now
+2025-12-16 20:28:00,893 - __main__ - INFO -   [🎄] 99 Nights in the Forest 🔦  | Players:    799,532 | Visits:  20,029,439,342 | Category: Top Playing Now
+2025-12-16 20:28:00,894 - __main__ - INFO -   Brookhaven 🏡RP                 | Players:    589,973 | Visits:  75,715,153,054 | Category: Top Playing Now
+2025-12-16 20:28:00,895 - __main__ - INFO -   [🎁] Steal a Brainrot           | Players:    559,071 | Visits:               0 | Category: Top Playing Now
+2025-12-16 20:28:00,895 - __main__ - INFO -   [🎁Day 16] Adopt Me!            | Players:    306,138 | Visits:  41,342,697,974 | Category: Top Playing Now
+2025-12-16 20:28:00,896 - __main__ - INFO - --------------------------------------------------------------------------------
+2025-12-16 20:28:00,896 - __main__ - INFO - Collection completed in 8.06 seconds
+2025-12-16 20:28:00,897 - __main__ - INFO - Processed 152 unique experiences
+2025-12-16 20:28:00,897 - __main__ - INFO - ==================================================
+2025-12-16 20:28:00,899 - __main__ - INFO - Result: {'status': 'success', 'experiences': 152, 'categories': ['Top Playing Now', 'Top Trending', 'Up-and-Coming'], 'using_fallback': False, 'fallback_categories': []}
+2025-12-16 20:55:20,429 - __main__ - INFO - Roblox Analytics System Starting...
+2025-12-16 20:55:20,430 - __main__ - INFO - Update interval: 30 minutes
+2025-12-16 20:55:20,430 - __main__ - INFO - Google Sheets: Disabled
+2025-12-16 20:55:20,430 - __main__ - INFO - Running single collection...
+2025-12-16 20:55:20,430 - __main__ - INFO - ==================================================
+2025-12-16 20:55:20,431 - __main__ - INFO - Starting Roblox data collection...
+2025-12-16 20:55:20,431 - __main__ - INFO - Fetching games from all categories...
+2025-12-16 20:55:20,431 - src.roblox_fetcher - INFO - Attempting to fetch live front-page categories from Roblox API...
+2025-12-16 20:55:20,649 - src.roblox_fetcher - INFO - Fetched 87 games from live API for 'top-playing-now'
+2025-12-16 20:55:20,650 - src.roblox_fetcher - INFO - Category 'Top Playing Now': 87 live games
+2025-12-16 20:55:20,809 - src.roblox_fetcher - INFO - Fetched 83 games from live API for 'top-trending'
+2025-12-16 20:55:20,809 - src.roblox_fetcher - INFO - Category 'Top Trending': 83 live games
+2025-12-16 20:55:20,916 - src.roblox_fetcher - INFO - Fetched 28 games from live API for 'up-and-coming'
+2025-12-16 20:55:20,916 - src.roblox_fetcher - INFO - Category 'Up-and-Coming': 28 live games
+2025-12-16 20:55:20,916 - src.roblox_fetcher - INFO - Category 'Top Playing Now': 87 live games
+2025-12-16 20:55:20,916 - src.roblox_fetcher - INFO - Category 'Top Trending': 83 live games
+2025-12-16 20:55:20,917 - src.roblox_fetcher - INFO - Category 'Up-and-Coming': 28 live games
+2025-12-16 20:55:20,917 - src.roblox_fetcher - INFO - Successfully fetched all categories from live API
+2025-12-16 20:55:20,918 - __main__ - INFO - Fetched 198 total games across 3 categories
+2025-12-16 20:55:20,918 - __main__ - INFO - Enriching game data with details and votes...
+2025-12-16 20:55:20,918 - src.roblox_fetcher - INFO - Fetching full details for 151 unique games...
+2025-12-16 20:55:21,605 - src.roblox_fetcher - INFO - Got details for 151 games
+2025-12-16 20:55:21,605 - src.roblox_fetcher - INFO - Fetching vote data...
+2025-12-16 20:55:21,941 - src.roblox_fetcher - INFO - Got votes for 151 games
+2025-12-16 20:55:21,942 - __main__ - INFO - Processing experience data...
+2025-12-16 20:55:21,942 - src.data_processor - INFO - Processing 87 games from Top Playing Now
+2025-12-16 20:55:21,943 - src.data_processor - INFO - Processing 83 games from Top Trending
+2025-12-16 20:55:21,945 - src.data_processor - INFO - Processing 28 games from Up-and-Coming
+2025-12-16 20:55:21,946 - src.data_processor - INFO - Processed 151 unique experiences
+2025-12-16 20:55:21,946 - __main__ - INFO - Google Sheets not configured. Data collected but not exported.
+2025-12-16 20:55:21,946 - __main__ - INFO - 
+Sample data collected:
+2025-12-16 20:55:21,946 - __main__ - INFO - --------------------------------------------------------------------------------
+2025-12-16 20:55:21,946 - __main__ - INFO -   [🎄UPD] Fish It! 🐟              | Players:    900,944 | Visits:   2,342,036,151 | Category: Top Playing Now
+2025-12-16 20:55:21,946 - __main__ - INFO -   [🎄] 99 Nights in the Forest 🔦  | Players:    759,565 | Visits:  20,030,714,886 | Category: Top Playing Now
+2025-12-16 20:55:21,946 - __main__ - INFO -   [🎁] Steal a Brainrot           | Players:    590,009 | Visits:  48,605,535,873 | Category: Top Playing Now
+2025-12-16 20:55:21,946 - __main__ - INFO -   Brookhaven 🏡RP                 | Players:    568,588 | Visits:  75,716,103,002 | Category: Top Playing Now
+2025-12-16 20:55:21,947 - __main__ - INFO -   [🎁Day 16] Adopt Me!            | Players:    331,817 | Visits:  41,343,085,097 | Category: Top Playing Now
+2025-12-16 20:55:21,947 - __main__ - INFO - --------------------------------------------------------------------------------
+2025-12-16 20:55:21,947 - __main__ - INFO - Collection completed in 1.52 seconds
+2025-12-16 20:55:21,947 - __main__ - INFO - Processed 151 unique experiences
+2025-12-16 20:55:21,947 - __main__ - INFO - ==================================================
+2025-12-16 20:55:21,947 - __main__ - INFO - Result: {'status': 'success', 'experiences': 151, 'categories': ['Top Playing Now', 'Top Trending', 'Up-and-Coming'], 'using_fallback': False, 'fallback_categories': []}
+2025-12-16 20:57:49,934 - __main__ - INFO - Roblox Analytics System Starting...
+2025-12-16 20:57:49,935 - __main__ - INFO - Update interval: 30 minutes
+2025-12-16 20:57:49,935 - __main__ - INFO - Google Sheets: Disabled
+2025-12-16 20:57:49,935 - __main__ - INFO - Running single collection...
+2025-12-16 20:57:49,935 - __main__ - INFO - ==================================================
+2025-12-16 20:57:49,935 - __main__ - INFO - Starting Roblox data collection...
+2025-12-16 20:57:49,935 - __main__ - INFO - Fetching games from all categories...
+2025-12-16 20:57:49,935 - src.roblox_fetcher - INFO - Attempting to fetch live front-page categories from Roblox API...
+2025-12-16 20:57:50,140 - src.roblox_fetcher - INFO - Fetched 87 games from live API for 'top-playing-now'
+2025-12-16 20:57:50,141 - src.roblox_fetcher - INFO - Category 'Top Playing Now': 87 live games
+2025-12-16 20:57:50,280 - src.roblox_fetcher - INFO - Fetched 83 games from live API for 'top-trending'
+2025-12-16 20:57:50,280 - src.roblox_fetcher - INFO - Category 'Top Trending': 83 live games
+2025-12-16 20:57:50,384 - src.roblox_fetcher - INFO - Fetched 28 games from live API for 'up-and-coming'
+2025-12-16 20:57:50,384 - src.roblox_fetcher - INFO - Category 'Up-and-Coming': 28 live games
+2025-12-16 20:57:50,384 - src.roblox_fetcher - INFO - Category 'Top Playing Now': 87 live games
+2025-12-16 20:57:50,384 - src.roblox_fetcher - INFO - Category 'Top Trending': 83 live games
+2025-12-16 20:57:50,385 - src.roblox_fetcher - INFO - Category 'Up-and-Coming': 28 live games
+2025-12-16 20:57:50,385 - src.roblox_fetcher - INFO - Successfully fetched all categories from live API
+2025-12-16 20:57:50,385 - __main__ - INFO - Fetched 198 total games across 3 categories
+2025-12-16 20:57:50,385 - __main__ - INFO - Enriching game data with details and votes...
+2025-12-16 20:57:50,385 - src.roblox_fetcher - INFO - Fetching full details for 151 unique games...
+2025-12-16 20:57:51,366 - src.roblox_fetcher - INFO - Got details for 151 games
+2025-12-16 20:57:51,366 - src.roblox_fetcher - INFO - Fetching vote data...
+2025-12-16 20:57:51,713 - src.roblox_fetcher - INFO - Got votes for 151 games
+2025-12-16 20:57:51,713 - __main__ - INFO - Processing experience data...
+2025-12-16 20:57:51,713 - src.data_processor - INFO - Processing 87 games from Top Playing Now
+2025-12-16 20:57:51,715 - src.data_processor - INFO - Processing 83 games from Top Trending
+2025-12-16 20:57:51,716 - src.data_processor - INFO - Processing 28 games from Up-and-Coming
+2025-12-16 20:57:51,716 - src.data_processor - INFO - Processed 151 unique experiences
+2025-12-16 20:57:51,717 - __main__ - INFO - Google Sheets not configured. Data collected but not exported.
+2025-12-16 20:57:51,717 - __main__ - INFO - 
+Sample data collected:
+2025-12-16 20:57:51,718 - __main__ - INFO - --------------------------------------------------------------------------------
+2025-12-16 20:57:51,718 - __main__ - INFO -   [🎄UPD] Fish It! 🐟              | Players:    900,763 | Visits:   2,342,080,609 | Category: Top Playing Now
+2025-12-16 20:57:51,718 - __main__ - INFO -   [🎄] 99 Nights in the Forest 🔦  | Players:    754,618 | Visits:  20,030,822,202 | Category: Top Playing Now
+2025-12-16 20:57:51,718 - __main__ - INFO -   [🎁] Steal a Brainrot           | Players:    606,226 | Visits:  48,605,864,707 | Category: Top Playing Now
+2025-12-16 20:57:51,718 - __main__ - INFO -   Brookhaven 🏡RP                 | Players:    564,887 | Visits:  75,716,190,565 | Category: Top Playing Now
+2025-12-16 20:57:51,718 - __main__ - INFO -   [🎁Day 16] Adopt Me!            | Players:    339,810 | Visits:  41,343,124,235 | Category: Top Playing Now
+2025-12-16 20:57:51,718 - __main__ - INFO - --------------------------------------------------------------------------------
+2025-12-16 20:57:51,718 - __main__ - INFO - Collection completed in 1.78 seconds
+2025-12-16 20:57:51,719 - __main__ - INFO - Processed 151 unique experiences
+2025-12-16 20:57:51,719 - __main__ - INFO - ==================================================
+2025-12-16 20:57:51,719 - __main__ - INFO - Result: {'status': 'success', 'experiences': 151, 'categories': ['Top Playing Now', 'Top Trending', 'Up-and-Coming'], 'using_fallback': False, 'fallback_categories': []}

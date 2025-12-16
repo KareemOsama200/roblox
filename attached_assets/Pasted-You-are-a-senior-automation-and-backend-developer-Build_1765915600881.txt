@@ -1,0 +1,141 @@
+You are a senior automation and backend developer.
+
+Build a fully working, production-ready automation system for Roblox data scraping and analytics.
+
+🎯 Goal
+
+Create a bot/script that automatically collects, structures, and updates data from Roblox front-page experiences across multiple categories and exports everything into Google Sheets, with scheduled updates.
+
+🔧 Technical Requirements
+
+Language: Python
+
+Use official Roblox public APIs whenever possible (avoid unnecessary browser automation).
+
+If scraping is required, use requests + headers (no Selenium unless absolutely necessary).
+
+Code must be clean, modular, scalable, and well-documented.
+
+📊 Data to Collect (for each Roblox Experience):
+
+Experience / Game Name
+
+Experience ID
+
+Category (e.g. Popular, Trending, Top Rated, etc.)
+
+Current live player count
+
+Total visits
+
+Favorites count
+
+Like / Dislike ratio or rating (if available)
+
+Creation date
+
+Last updated timestamp (when the script ran)
+
+🗂 Categories
+
+Automatically pull experiences from multiple Roblox front-page categories, such as:
+
+Popular
+
+Trending
+
+Top Rated
+
+Recommended
+
+Make the category list easy to extend later.
+
+🔁 Automation & Scheduling
+
+The script must:
+
+Run fully automatically
+
+Be configurable to run every X minutes/hours
+
+Include instructions for:
+
+Running locally
+
+Running via cron / task scheduler
+
+Optional cloud deployment
+
+📤 Google Sheets Integration
+
+Automatically create or connect to a Google Sheet
+
+Each experience should be:
+
+Added if new
+
+Updated if it already exists
+
+Avoid duplicates
+
+Use Google Sheets API with a service account
+
+Include clear setup steps (credentials, permissions, etc.)
+
+🧠 Architecture
+
+Organize the project with:
+
+Separate modules for:
+
+Roblox data fetching
+
+Data processing
+
+Google Sheets handling
+
+Scheduling
+
+Central config file for:
+
+Categories
+
+Sheet ID
+
+Update frequency
+
+🛡 Reliability & Safety
+
+Handle API limits and errors gracefully
+
+Retry logic for failed requests
+
+Logging for:
+
+Successful runs
+
+Errors
+
+📦 Deliverables
+
+Provide:
+
+Full Python project code
+
+Clear step-by-step setup instructions
+
+Example Google Sheet structure
+
+Notes on how to extend or modify the system later
+
+✅ Final Result
+
+At the end, the system should:
+
+Continuously track Roblox front-page experiences
+
+Keep Google Sheets updated with the latest metrics
+
+Require minimal manual intervention
+
+Build this as if it will be used in a real analytics business.
